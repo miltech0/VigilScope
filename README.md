@@ -6,6 +6,9 @@ investigation workbench built with Python.
 [![CI](https://github.com/miltech0/VigilScope/actions/workflows/ci.yml/badge.svg)](https://github.com/miltech0/VigilScope/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/miltech0/VigilScope/actions/workflows/codeql.yml/badge.svg)](https://github.com/miltech0/VigilScope/actions/workflows/codeql.yml)
 [![Latest release](https://img.shields.io/github/v/release/miltech0/VigilScope?display_name=tag)](https://github.com/miltech0/VigilScope/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
+[![Platform: Windows](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4.svg)](#)
 
 VigilScope is an EDR-inspired, passive desktop application for understanding
 what is happening on one local Windows computer. It combines system metrics,
@@ -61,10 +64,17 @@ application. The selected language is saved for the next launch.
 
 ## Screenshots
 
-Real project screenshots are not bundled yet. See
-[`docs/screenshots/README.md`](docs/screenshots/README.md) for the capture
-checklist and naming guidance. No mock or fabricated product screenshots are
-used.
+Real product screenshots, captured from a local Windows 10/11 run:
+
+| Dashboard | Network analysis | Detections |
+| --- | --- | --- |
+| ![Genel bakış](docs/screenshots/01-genel-tr.png) | ![Ağ analizi](docs/screenshots/02-ag-analizi-tr.png) | ![Tespitler](docs/screenshots/03-tespitler-tr.png) |
+
+The interface ships with Turkish and English locales and switches at runtime
+without a restart. Screenshots above are from a clean, freshly installed
+database, so every counter starts at zero.
+
+Private values (hostname, LAN addresses) are masked in the published images.
 
 ## Language Support
 
@@ -435,3 +445,18 @@ and findings are investigative signals, not proof of malware. It is not a
 full-featured commercial EDR and is not a replacement for commercial endpoint
 protection, organizational monitoring, incident-response procedures, or
 professional security advice.
+
+## License
+
+MIT — see [LICENSE](LICENSE). You may use, modify, redistribute, and sell this
+software. It is provided as-is, without warranty.
+
+## Legal notice
+
+VigilScope performs **passive, local observation only**. It reads the local
+socket table, the process list, and system metrics through `psutil`; it does not
+scan remote hosts, inject into processes, capture packets, or modify the system.
+
+Run it only on machines you own or are explicitly authorised to inspect.
+Monitoring another person's computer without consent is a criminal offence
+under Turkish law (TCK 243–245) and equivalent laws elsewhere.

@@ -1,7 +1,7 @@
 """Canonical product metadata used by the application and exports."""
 
 PRODUCT_NAME = "VigilScope"
-PRODUCT_VERSION = "0.1.0"
+PRODUCT_VERSION = "0.1.1"
 PRODUCT_SLUG = "vigilscope"
 PRODUCT_TAGLINE_EN = "Local Endpoint Visibility & Detection"
 PRODUCT_TAGLINE_TR = "Yerel Uç Nokta Görünürlüğü ve Tespit"

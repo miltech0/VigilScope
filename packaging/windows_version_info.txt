@@ -18,12 +18,12 @@ VSVersionInfo(
         [
           StringStruct('CompanyName', 'VigilScope Community'),
           StringStruct('FileDescription', 'VigilScope local endpoint visibility and detection workbench'),
-          StringStruct('FileVersion', '0.1.0.0'),
+          StringStruct('FileVersion', '0.1.1.0'),
           StringStruct('InternalName', 'VigilScope'),
           StringStruct('LegalCopyright', 'Copyright (c) 2026 VigilScope contributors'),
           StringStruct('OriginalFilename', 'VigilScope.exe'),
           StringStruct('ProductName', 'VigilScope'),
-          StringStruct('ProductVersion', '0.1.0'),
+          StringStruct('ProductVersion', '0.1.1'),
         ],
       )
     ]),

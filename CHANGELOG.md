@@ -2,6 +2,20 @@
 
 All notable changes to VigilScope are documented here.
 
+## 0.1.1 — 2026-07-21
+
+### Fixed
+
+- Release artifact filenames now match the release tag; the v0.1.1 archive is
+  named `VigilScope-windows-x64-0.1.1.zip` instead of `0.1.0`.
+- `PRODUCT_VERSION`, Windows file metadata, and the bug-report template now
+  report 0.1.1 consistently.
+
+### Added
+
+- `LICENSE` (MIT). The repository was previously published without a license,
+  which left downstream use and redistribution undefined.
+
 ## 0.1.0 — 2026-07-19
 
 ### Added
